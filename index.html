@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>SLS Portal Login</title>
+    <link rel="icon" type="image/png" href="SLS.png"><link rel="stylesheet" href="style.css">
+    <style>
+        .error-message {
+            color: #dc2626;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            text-align: center;
+            display: none;
+            padding: 8px;
+            background: #fee2e2;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="center-body">
+    <div class="login-box">
+        <div class="logo-wrapper"><img src="SLS.png" class="logo"></div>
+        <h2>SLS Portal Login</h2>
+        
+        <input id="username" placeholder="Username (Section or ADMIN)" style="display:block; width:100%; margin-bottom:10px; padding:10px;">
+        
+        <input id="password" type="password" placeholder="Password" style="display:block; width:100%; margin-bottom:10px; padding:10px;">
+        
+        <div id="errorMessage" class="error-message"></div>
+        
+        <button onclick="window.login()" class="submit-btn" style="width:100%;">Enter Dashboard</button>
+        
+        <div style="margin-top: 20px; font-size: 0.8rem; color: #6b7280; text-align: center;">
+        
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
